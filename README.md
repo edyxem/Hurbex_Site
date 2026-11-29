@@ -3,7 +3,7 @@
 # Hurbex website
 
 The showcase and download website of [Hurbex](https://github.com/edyxem/Hurbex_Launcher), the free
-and open-source game launcher for Windows. Address: <https://edyxem.github.io/Hurbex_Site/>
+and open-source game launcher for Windows.
 (published on launch day, 5 December 2026).
 
 Made with Vite, React and TypeScript, plain CSS. No cookies, no trackers, no visit statistics;
