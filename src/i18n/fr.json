@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "home": "Hurbex — Tous tes jeux. Un seul endroit.",
+    "download": "Hurbex — Télécharger",
+    "stats": "Hurbex — Stats",
+    "news": "Hurbex — News",
+    "legal": "Hurbex — Mentions légales",
+    "privacy": "Hurbex — Confidentialité",
+    "notFound": "Hurbex — Page introuvable"
+  },
+  "nav": {
+    "features": "Fonctionnalités",
+    "friends": "Amis",
+    "stats": "Stats",
+    "news": "News",
+    "github": "GitHub",
+    "download": "Télécharger",
+    "homeAria": "Hurbex, accueil",
+    "mainAria": "Navigation principale",
+    "langAria": "Langue"
+  },
+  "footer": {
+    "tagline": "Tous tes jeux PC dans un seul launcher. Gratuit et open source.",
+    "site": "Site",
+    "download": "Télécharger",
+    "stats": "Stats",
+    "news": "News",
+    "source": "Code source",
+    "feedback": "Tes retours",
+    "bug": "Signaler un bug",
+    "idea": "Proposer une idée",
+    "feedbackNote": "Sur GitHub, en français ou en anglais.",
+    "follow": "Suivre le projet",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "copyright": "© 2026 Hurbex · Licence MIT"
+  },
+  "home": {
+    "badge": "Sortie le {dateYear}",
+    "title": "Tous tes jeux.\nUn seul endroit.",
+    "text": "Steam, Epic, GOG, Battle.net… Hurbex réunit tous tes jeux dans une seule bibliothèque. Un clic, et tu joues.",
+    "download": "Télécharger gratuitement",
+    "github": "Voir sur GitHub",
+    "note": "Windows 10 et 11 · Gratuit · Open source",
+    "heroAlt": "La bibliothèque d'Hurbex : carrousel 3D des jaquettes et bouton Jouer",
+    "principle": {
+      "label": "Le principe",
+      "title": "Un clic.\nLe jeu démarre.",
+      "text": "Fini de passer d'un launcher à l'autre. Choisis ton jeu dans Hurbex : il se lance directement, peu importe la boutique, sans ouvrir son launcher.",
+      "folderTitle": "Tes jeux dans un simple dossier ?",
+      "folderText": "Jeux indé, itch.io, installateurs GOG… Hurbex les regroupe avec tous les autres et les lance pour toi. Il devient leur launcher.",
+      "shotAlt": "Hurbex pendant une partie"
+    },
+    "stores": {
+      "label": "Tes jeux, d'où qu'ils viennent",
+      "folders": "Tes dossiers"
+    },
+    "features": {
+      "label": "Fonctionnalités",
+      "title": "Pensé pour le plaisir de jouer.",
+      "items": [
+        { "alt": "Fiche d'un jeu", "title": "Une bibliothèque qui claque", "text": "Jaquettes, descriptions et genres ajoutés tout seuls. Ta collection n'a jamais été aussi belle." },
+        { "alt": "Recherche rapide", "title": "Trouve tout, tout de suite", "text": "Trois lettres et ton jeu est là. Au clavier comme à la manette." },
+        { "alt": "Statistiques de jeu", "title": "Ton année de jeu", "text": "Heures jouées, séries, jeux favoris : tes stats, toujours à jour." },
+        { "alt": "Profil du joueur", "title": "Monte de niveau", "text": "Gagne de l'XP en jouant, débloque des badges et montre ta carte de joueur." }
+      ]
+    },
+    "friends": {
+      "tag": "Inclus dès la v1",
+      "title": "Joue avec\ntes potes.",
+      "text": "Connecte-toi en un clic avec Discord, ou avec ton e-mail. Retrouve tes amis dans Hurbex, vois à quoi ils jouent et rejoins-les en un clic.",
+      "points": ["Discord ou e-mail", "Qui joue, en direct", "Rejoins en un clic", "Discute et invite"],
+      "note": "Le compte sert seulement aux amis : tout le reste marche sans compte.",
+      "live": "En jeu maintenant",
+      "invites": "T'invite",
+      "join": "Rejoindre",
+      "later": "Plus tard",
+      "since": ["depuis 12 min", "depuis 48 min", "depuis 1 h"],
+      "invite": "**Nyx** t'invite sur **Fortnite**"
+    },
+    "light": {
+      "label": "Léger, gratuit, open source",
+      "title": "Il se fait oublier\nquand tu joues.",
+      "items": [
+        { "n": "5", "u": "Mo", "t": "à télécharger" },
+        { "n": "96", "u": "Mo", "t": "de mémoire, c'est tout" },
+        { "n": "0", "u": "%", "t": "de processeur au repos" },
+        { "n": "0", "u": "€", "t": "gratuit, pour de vrai" }
+      ]
+    },
+    "news": {
+      "label": "News",
+      "title": "Les dernières nouvelles",
+      "all": "Toutes les news →",
+      "cards": [
+        { "slug": "beta-ouverte-5-decembre", "date": "2026-11-27", "category": "version", "title": "Hurbex sort le 5 décembre", "text": "La v1 arrive dans une semaine. Voici tout ce qu'elle contient." },
+        { "slug": "bientot-joue-avec-tes-amis", "date": "2026-11-26", "category": "nouveaute", "title": "Joue avec tes amis", "text": "Connexion avec Discord ou par e-mail, amis en ligne, invitations." },
+        { "slug": "tes-jeux-retro-dans-hurbex", "date": "2026-11-25", "category": "avenir", "title": "Tes jeux rétro dans Hurbex", "text": "Bientôt, tes jeux d'émulateur rejoignent ta bibliothèque." }
+      ]
+    },
+    "cta": {
+      "title": "Range tes launchers.\nGarde tes jeux.",
+      "button": "Télécharger Hurbex",
+      "note": "Gratuit · Windows 10 et 11"
+    }
+  },
+  "download": {
+    "label": "Télécharger",
+    "betaTag": "Bêta ouverte",
+    "title": "Prêt en\nune minute.",
+    "textBefore": "Hurbex {version} arrive en bêta ouverte le {date}. Installe-le, il trouve tes jeux tout seul. Pas de compte, pas de configuration.",
+    "textAfter": "Hurbex {version} est en bêta ouverte. Installe-le, il trouve tes jeux tout seul. Pas de compte, pas de configuration.",
+    "textAfterStable": "Installe Hurbex, il trouve tes jeux tout seul. Pas de compte, pas de configuration.",
+    "soon": "Disponible le {date}",
+    "follow": "Suivre le projet sur GitHub",
+    "hintBefore": "Le bouton de téléchargement apparaîtra ici le jour de la sortie.",
+    "hintAfter": "Version {version} · {size} · Windows 10 et 11 (64 bits)",
+    "buttonBeta": "Télécharger la bêta",
+    "button": "Télécharger",
+    "loading": "Recherche de la dernière version…",
+    "error": "Impossible de joindre GitHub pour le moment.",
+    "errorLink": "Voir les versions sur GitHub",
+    "tagBeta": "Bêta {version}",
+    "tagVersion": "Version {version}",
+    "tags": ["Windows 10 / 11", "{size}", "Gratuit", "FR · EN"],
+    "mb": "{n} Mo",
+    "shotAlt": "La bibliothèque d'Hurbex",
+    "stepsTitle": "Trois étapes, c'est tout",
+    "steps": [
+      { "t": "Télécharge", "d": "Un seul petit fichier de {size}." },
+      { "t": "Installe", "d": "Double-clic, et c'est installé. Pas besoin d'être administrateur." },
+      { "t": "Joue", "d": "Hurbex trouve tes jeux tout seul. Choisis-en un, clique sur Jouer." }
+    ],
+    "smartTitle": "Windows affiche « Windows a protégé votre ordinateur » ?",
+    "smartText": "C'est normal pour un nouveau logiciel indépendant. Clique sur **Informations complémentaires**, puis **Exécuter quand même**. Le code est public sur GitHub.",
+    "smartAria": "Illustration de la fenêtre Windows SmartScreen",
+    "smartWinTitle": "Windows a protégé votre ordinateur",
+    "smartWinMore": "Informations complémentaires",
+    "smartWinRun": "Exécuter quand même",
+    "build": "Tu préfères compiler toi-même ?",
+    "buildLink": "Tout est sur GitHub →"
+  },
+  "stats": {
+    "label": "Stats",
+    "title": "Ta vie de joueur,\nen chiffres.",
+    "text": "Hurbex garde la trace de chaque partie, tout seul. Tu n'as rien à faire, juste à jouer.",
+    "shotAlt": "Écran des statistiques d'Hurbex",
+    "discover": "Tout ce que tu vas découvrir",
+    "items": [
+      { "t": "Ton temps de jeu", "d": "Par jeu et au total. Tu sauras enfin combien d'heures tu as mis dans ton jeu préféré." },
+      { "t": "Tes séries", "d": "Ton calendrier de jeu, tes jours d'affilée, ton jour et ton heure préférés." },
+      { "t": "Ton top", "d": "Le classement de tes jeux les plus joués, mis à jour après chaque partie." },
+      { "t": "Tes FPS", "d": "Les images par seconde de chaque partie, mesurées sans toucher au jeu." }
+    ],
+    "profileLabel": "Profil",
+    "profileTitle": "Joue, gagne de l'XP,\ncollectionne.",
+    "profileText": "Chaque heure de jeu te fait monter de niveau. Tes habitudes débloquent des badges. Partage ta carte de joueur en image.",
+    "badges": ["Noctambule", "Marathonien", "Série de 7 jours", "Fidèle", "Touche-à-tout", "Centenaire"],
+    "profileAlt": "Profil du joueur avec niveau et badges",
+    "privateStrong": "Tes stats restent sur ton PC.",
+    "privateText": "Personne d'autre ne les voit, sauf si tu les partages.",
+    "try": "Essayer Hurbex"
+  },
+  "news": {
+    "label": "News",
+    "title": "Quoi de neuf ?",
+    "text": "Les sorties, les nouveautés et ce qui arrive bientôt dans Hurbex.",
+    "filterAria": "Filtrer les news",
+    "filters": {
+      "all": "Tout",
+      "version": "Versions",
+      "nouveaute": "Nouveautés",
+      "avenir": "À venir",
+      "correctif": "Correctifs",
+      "coulisses": "Coulisses"
+    },
+    "kinds": {
+      "version": "Version",
+      "nouveaute": "Nouveauté",
+      "avenir": "À venir",
+      "correctif": "Correctif",
+      "coulisses": "Coulisses"
+    },
+    "featured": "À la une",
+    "readMore": "Lire la suite →",
+    "empty": "Pas encore de news dans cette catégorie."
+  },
+  "article": {
+    "back": "← Toutes les news",
+    "readTime": "{n} min de lecture",
+    "feedbackTitle": "Une idée, un souci ?",
+    "feedbackText": "Dis-le sur GitHub, chaque retour est lu.",
+    "feedbackButton": "Donner mon avis",
+    "previous": "← Précédente",
+    "tryLabel": "Essayer",
+    "tryBeta": "Rejoindre la bêta →",
+    "tryStable": "Télécharger Hurbex →"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "Cette page n'existe pas, ou plus.",
+    "home": "Retour à l'accueil"
+  }
+}
