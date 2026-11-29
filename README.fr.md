@@ -3,7 +3,7 @@
 # Site web d'Hurbex
 
 Le site vitrine et de téléchargement d'[Hurbex](https://github.com/edyxem/Hurbex_Launcher), le
-launcher de jeux gratuit et open source pour Windows. Adresse : <https://edyxem.github.io/Hurbex_Site/>
+launcher de jeux gratuit et open source pour Windows.
 (mis en ligne le jour de la sortie, le 5 décembre 2026).
 
 Fait avec Vite, React et TypeScript, en CSS simple. Pas de cookies, pas de traceurs, pas de
