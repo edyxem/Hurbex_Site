@@ -1,13 +1,17 @@
 // The list of the site's pages: which address shows which page.
+import { lazy } from 'react';
 import { Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
-import Article from './pages/Article';
 import Download from './pages/Download';
 import Home from './pages/Home';
-import Legal from './pages/Legal';
-import News from './pages/News';
 import NotFound from './pages/NotFound';
 import Stats from './pages/Stats';
+
+// The news and legal pages carry the Markdown reader and every article: they are only
+// downloaded when someone opens them, so the home page stays light.
+const News = lazy(() => import('./pages/News'));
+const Article = lazy(() => import('./pages/Article'));
+const Legal = lazy(() => import('./pages/Legal'));
 
 export default function App() {
   return (

@@ -1,5 +1,5 @@
 // What every page shares: the header on top, the footer at the bottom, the page in between.
-import { useEffect } from 'react';
+import { Suspense, useEffect } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import site from '../../content/site.json';
 import { useT, type Lang } from '../i18n/i18n';
@@ -112,7 +112,10 @@ export default function Layout() {
       <ScrollManager />
       <Header />
       <main>
-        <Outlet />
+        {/* While a page that loads on demand (news, legal) arrives: an empty space, the header stays. */}
+        <Suspense fallback={<div className="page-loading" />}>
+          <Outlet />
+        </Suspense>
       </main>
       <Footer />
     </div>

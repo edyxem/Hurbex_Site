@@ -270,6 +270,7 @@ a.tag:hover { color: #FFFFFF; background: #262626; }
 .prose em { color: #A3A3A3; }
 .legal { padding-top: 72px; padding-bottom: 120px; }
 .notfound { padding-bottom: 160px; }
+.page-loading { min-height: 70vh; }
 
 /* ---------- Tablets and phones ---------- */
 @media (max-width: 900px) {
