@@ -1,0 +1,134 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-27T12:00:00Z"
+  },
+  "title": "Hurbex — maquette du site",
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5200,
+      "title": "Accueil",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Telecharger.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1900,
+      "title": "Télécharger",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Stats.dc.html": {
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 3300,
+      "title": "Stats",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "News.dc.html": {
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1900,
+      "title": "News",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Article.dc.html": {
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 2300,
+      "title": "News · article",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "Amis.dc.html": {
+      "x": 0,
+      "y": 5560,
+      "w": 1600,
+      "h": 877,
+      "title": "Amis · hub (visuel dessiné)"
+    },
+    "AmisDiscussion.dc.html": {
+      "x": 1680,
+      "y": 5560,
+      "w": 1600,
+      "h": 877,
+      "title": "Amis · discussion et invitation (visuel dessiné)"
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Telecharger.dc.html",
+    "Stats.dc.html",
+    "News.dc.html",
+    "Article.dc.html",
+    "Amis.dc.html",
+    "AmisDiscussion.dc.html"
+  ],
+  "notes": {
+    "titre": {
+      "x": 0,
+      "y": -320,
+      "text": "Site Hurbex — maquette v2 (plus courte, plus vendeuse, cartes 3D)",
+      "kind": "title1",
+      "maxW": 7520
+    },
+    "captures": {
+      "x": 7600,
+      "y": 0,
+      "text": "Captures : vraies captures de l'app (hurbex.exe --showcase, 28/11/2026), en français. Versions anglaises prêtes dans hurbex-site/captures/en.",
+      "w": 360,
+      "fill": "orange"
+    },
+    "reseaux": {
+      "x": 7600,
+      "y": 520,
+      "text": "Footer : les réseaux sont des emplacements [RÉSEAU] en attendant tes liens. Retours = GitHub Issues (Discussions est désactivé sur le dépôt).",
+      "w": 360,
+      "fill": "blue"
+    },
+    "3d": {
+      "x": 7600,
+      "y": 1040,
+      "text": "3D : passe la souris sur les captures et les cartes, elles s'inclinent vers toi avec un reflet. En pause si « réduire les animations » est activé dans Windows.",
+      "w": 360,
+      "fill": "purple"
+    },
+    "news": {
+      "x": 7600,
+      "y": 1560,
+      "text": "News : ce sont des exemples d'annonces (sortie, amis, émulateurs…). Les vraies seront écrites au moment de chaque sortie.",
+      "w": 360,
+      "fill": "green"
+    },
+    "amis_titre": {
+      "x": 0,
+      "y": 5260,
+      "text": "Visuels Amis — dessinés pour le site (pas des captures de l'app)",
+      "kind": "title1",
+      "maxW": 3280
+    },
+    "amis_info": {
+      "x": 3360,
+      "y": 5560,
+      "text": "Avatars : personnages de manga (AniList), pour faire vrai dans la maquette. Jaquettes réelles, pseudos inventés. Avatars libres de droits (CC0) gardés de côté dans hurbex-site/amis/av-libres pour le site public.",
+      "w": 360,
+      "fill": "pink"
+    }
+  },
+  "designSystems": []
+}
