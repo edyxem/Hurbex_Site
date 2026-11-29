@@ -260,6 +260,9 @@ a.tag:hover { color: #FFFFFF; background: #262626; }
 .prose h1 { font-family: Anybody, sans-serif; font-stretch: 125%; font-weight: 800; font-size: clamp(36px, 5vw, 56px); line-height: 1.04; }
 .prose h2 { font-family: Anybody, sans-serif; font-stretch: 125%; font-weight: 800; font-size: 28px; margin: 24px 0 0; }
 .prose h3 { font-size: 20px; font-weight: 600; margin: 8px 0 0; }
+.prose h4 { font-size: 18px; font-weight: 600; margin: 4px 0 0; color: #F2F2F2; }
+.legal .prose h3 { font-family: Anybody, sans-serif; font-stretch: 125%; font-weight: 800; font-size: 22px; margin-top: 16px; }
+.prose a { overflow-wrap: anywhere; }
 .prose ul, .prose ol { padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
 .prose li p { margin: 0; }
 .prose b, .prose strong { color: #F2F2F2; font-weight: 600; }
