@@ -2,7 +2,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import NewsCard from '../components/NewsCard';
-import { Shot, Zones, usePageTitle, type ShotName } from '../components/bits';
+import { Shot, usePageTitle, type ShotName } from '../components/bits';
+import { useTilt } from '../components/useTilt';
 import { shortDate, useT } from '../i18n/i18n';
 import { allNews, CATEGORIES, type Category } from '../lib/news';
 
@@ -13,6 +14,7 @@ export default function News() {
   const t = d.news;
   usePageTitle(d.meta.news);
   const [filter, setFilter] = useState<Filter>('all');
+  const tilt = useTilt();
 
   const news = allNews(lang);
   const featured = news.find((n) => n.featured);
@@ -38,9 +40,8 @@ export default function News() {
 
       {featured && (filter === 'all' || featured.category === filter) && (
         <section className="wrap pt48">
-          <Link to={`/news/${featured.slug}`} className="tilt">
-            <Zones />
-            <div className="face card featured">
+          <Link to={`/news/${featured.slug}`} className="tilt" {...tilt.handlers}>
+            <div ref={tilt.face} className="face card featured">
               {featured.image && (
                 <div className="pop featured-img">
                   <Shot name={featured.image as ShotName} alt={featured.title} />

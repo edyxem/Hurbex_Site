@@ -118,7 +118,6 @@ export default function Home() {
       <section id="amis" className="wrap sec">
         <div className="card friends-box">
           <div className="col g22 grow1 basis380">
-            <span className="tag self-start">{h.friends.tag}</span>
             <h2 className="ttl h-l"><Rich text={h.friends.title} /></h2>
             <p className="body max460">{h.friends.text}</p>
             <div className="points">

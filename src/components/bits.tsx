@@ -1,6 +1,7 @@
 // Small building blocks shared by every page.
 import { Fragment, useEffect, type ReactNode } from 'react';
 import { useT } from '../i18n/i18n';
+import { useTilt } from './useTilt';
 
 const BASE = import.meta.env.BASE_URL; // "/Hurbex_Site/"
 
@@ -28,23 +29,13 @@ export function usePageTitle(title: string) {
   }, [title]);
 }
 
-/** 3D tilt: 9 invisible zones over the card; the zone under the mouse decides the rotation (pure CSS). */
-export function Tilt({ className = '', faceClass = '', children }: { className?: string; faceClass?: string; children: ReactNode }) {
+/** A card that tilts in 3D and catches the light under the mouse (see useTilt.ts). */
+export function Tilt({ className = '', faceClass = '', hero = false, children }: { className?: string; faceClass?: string; hero?: boolean; children: ReactNode }) {
+  const { face, handlers } = useTilt(hero);
   return (
-    <div className={`tilt ${className}`}>
-      <Zones />
-      <div className={`face ${faceClass}`}>{children}</div>
+    <div className={`tilt ${hero ? 'hero3d ' : ''}${className}`} {...handlers}>
+      <div ref={face} className={`face ${faceClass}`}>{children}</div>
     </div>
-  );
-}
-
-export function Zones() {
-  return (
-    <>
-      {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => (
-        <span key={i} className={`z z${i}`} />
-      ))}
-    </>
   );
 }
 
@@ -73,7 +64,7 @@ export function Shot({ name, alt, eager = false, className = 'shot' }: { name: S
 /** A screenshot that tilts in 3D under the mouse. */
 export function TiltShot({ name, alt, hero = false, eager = false }: { name: ShotName; alt: string; hero?: boolean; eager?: boolean }) {
   return (
-    <Tilt className={hero ? 'hero3d' : ''} faceClass="r18">
+    <Tilt hero={hero} faceClass="r18">
       <Shot name={name} alt={alt} eager={eager} />
     </Tilt>
   );

@@ -114,27 +114,17 @@ a.tag:hover { color: #FFFFFF; background: #262626; }
 .rel { position: relative; }
 .above { position: relative; z-index: 1; }
 
-/* ---------- 3D tilt (no JavaScript) ----------
-   9 invisible zones cover each card (3 x 3). The zone under the mouse decides the rotation
-   and where the light reflection sits. */
+/* ---------- 3D tilt ----------
+   The angle follows the mouse, frame by frame (src/components/useTilt.ts writes the transform
+   and --gx / --gy, the spot where the light reflection sits). */
 .tilt { position: relative; display: block; perspective: 1200px; text-decoration: none; color: #F2F2F2; }
 .tilt:hover { color: #F2F2F2; }
-.tilt .face { position: relative; height: 100%; transform-style: preserve-3d; transition: transform 600ms cubic-bezier(.2, .8, .2, 1), box-shadow 600ms ease; --gx: 50%; --gy: 30%; }
-.tilt .face::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(circle at var(--gx) var(--gy), #ffffff26, transparent 55%); opacity: 0; transition: opacity 260ms ease; }
-.tilt:hover .face { box-shadow: 0 40px 80px -30px #000, 0 0 0 1px #ffffff26; }
+.tilt .face { position: relative; height: 100%; transform-style: preserve-3d; transition: box-shadow 400ms ease; --gx: 50%; --gy: 30%; }
+.tilt .face::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(circle at var(--gx) var(--gy), #ffffff26, transparent 55%); opacity: 0; transition: opacity 300ms ease; }
+.tilt:hover .face { box-shadow: 0 40px 80px -30px #000, 0 0 0 1px #ffffff26; will-change: transform; }
 .tilt:hover .face::after { opacity: 1; }
-.tilt .z { position: absolute; z-index: 5; width: 33.4%; height: 33.4%; }
 .pop { transform: translateZ(40px); }
 .pop2 { transform: translateZ(80px); }
-.z1 { left: 0; top: 0; } .tilt:has(.z1:hover) .face { transform: rotateX(7deg) rotateY(-7deg) translateZ(12px); --gx: 15%; --gy: 15%; }
-.z2 { left: 33.333%; top: 0; } .tilt:has(.z2:hover) .face { transform: rotateX(7deg) rotateY(0deg) translateZ(12px); --gx: 50%; --gy: 15%; }
-.z3 { left: 66.666%; top: 0; } .tilt:has(.z3:hover) .face { transform: rotateX(7deg) rotateY(7deg) translateZ(12px); --gx: 85%; --gy: 15%; }
-.z4 { left: 0; top: 33.333%; } .tilt:has(.z4:hover) .face { transform: rotateX(0deg) rotateY(-7deg) translateZ(12px); --gx: 15%; --gy: 50%; }
-.z5 { left: 33.333%; top: 33.333%; } .tilt:has(.z5:hover) .face { transform: rotateX(0deg) rotateY(0deg) translateZ(12px); --gx: 50%; --gy: 50%; }
-.z6 { left: 66.666%; top: 33.333%; } .tilt:has(.z6:hover) .face { transform: rotateX(0deg) rotateY(7deg) translateZ(12px); --gx: 85%; --gy: 50%; }
-.z7 { left: 0; top: 66.666%; } .tilt:has(.z7:hover) .face { transform: rotateX(-7deg) rotateY(-7deg) translateZ(12px); --gx: 15%; --gy: 85%; }
-.z8 { left: 33.333%; top: 66.666%; } .tilt:has(.z8:hover) .face { transform: rotateX(-7deg) rotateY(0deg) translateZ(12px); --gx: 50%; --gy: 85%; }
-.z9 { left: 66.666%; top: 66.666%; } .tilt:has(.z9:hover) .face { transform: rotateX(-7deg) rotateY(7deg) translateZ(12px); --gx: 85%; --gy: 85%; }
 .hero3d .face { transform: rotateX(16deg) scale(.96); }
 
 /* ---------- Drifting wall of covers ---------- */
