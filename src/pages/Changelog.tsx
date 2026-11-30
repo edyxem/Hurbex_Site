@@ -10,10 +10,12 @@ import { useT } from '../i18n/i18n';
 
 type State = { status: 'loading' } | { status: 'ok'; text: string } | { status: 'error' };
 
-/** Removes the "English · Français" line at the top and turns relative links into GitHub links. */
-function prepare(md: string): string {
+/** Removes the "English · Français" line at the top, gives the page its own title ("Changelog")
+ *  and turns relative links into GitHub links. */
+function prepare(md: string, title: string): string {
   const lines = md.split(/\r?\n/);
   while (lines.length && !lines[0].startsWith('#')) lines.shift();
+  if (lines.length && lines[0].startsWith('# ')) lines[0] = `# ${title}`;
   return lines.join('\n').replace(/\]\((?!https?:|#|mailto:)([^)]+)\)/g, `](${site.links.changelogPage}$1)`);
 }
 
@@ -32,7 +34,7 @@ export default function Changelog() {
         if (!res.ok) throw new Error(`GitHub answered ${res.status}`);
         return res.text();
       })
-      .then((text) => setState({ status: 'ok', text: prepare(text) }))
+      .then((text) => setState({ status: 'ok', text: prepare(text, t.title) }))
       .catch((e: unknown) => {
         if (!ctrl.signal.aborted) {
           console.warn('Hurbex changelog lookup failed:', e);
@@ -40,7 +42,7 @@ export default function Changelog() {
         }
       });
     return () => ctrl.abort();
-  }, [file]);
+  }, [file, t.title]);
 
   return (
     <div className="narrow legal changelog">
