@@ -6,7 +6,8 @@
     "news": "Hurbex — News",
     "legal": "Hurbex — Legal notice",
     "privacy": "Hurbex — Privacy",
-    "notFound": "Hurbex — Page not found"
+    "notFound": "Hurbex — Page not found",
+    "changelog": "Hurbex — Changelog"
   },
   "nav": {
     "features": "Features",
@@ -26,6 +27,7 @@
     "stats": "Stats",
     "news": "News",
     "source": "Source code",
+    "changelog": "Changelog",
     "feedback": "Your feedback",
     "bug": "Report a bug",
     "idea": "Suggest an idea",
@@ -137,7 +139,9 @@
     "smartWinMore": "More info",
     "smartWinRun": "Run anyway",
     "build": "Rather build it yourself?",
-    "buildLink": "It's all on GitHub →"
+    "buildLink": "It's all on GitHub →",
+    "changelog": "What changes in each version:",
+    "changelogLink": "Changelog →"
   },
   "stats": {
     "label": "Stats",
@@ -194,6 +198,12 @@
     "tryLabel": "Try it",
     "tryBeta": "Join the beta →",
     "tryStable": "Download Hurbex →"
+  },
+  "changelog": {
+    "title": "Changelog",
+    "loading": "Loading the changelog…",
+    "error": "GitHub can't be reached right now.",
+    "errorLink": "Read the changelog on GitHub"
   },
   "notFound": {
     "title": "Page not found",

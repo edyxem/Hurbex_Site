@@ -8,7 +8,9 @@
     "github": "https://github.com/edyxem/Hurbex_Launcher",
     "releases": "https://github.com/edyxem/Hurbex_Launcher/releases",
     "issues": "https://github.com/edyxem/Hurbex_Launcher/issues/new",
-    "releasesApi": "https://api.github.com/repos/edyxem/Hurbex_Launcher/releases?per_page=10"
+    "releasesApi": "https://api.github.com/repos/edyxem/Hurbex_Launcher/releases?per_page=10",
+    "changelogRaw": "https://raw.githubusercontent.com/edyxem/Hurbex_Launcher/main/",
+    "changelogPage": "https://github.com/edyxem/Hurbex_Launcher/blob/main/"
   },
   "social": [
     {

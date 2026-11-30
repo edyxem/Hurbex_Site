@@ -211,7 +211,7 @@ a.tag:hover { color: #FFFFFF; background: #262626; }
 .smart-win-title { font-size: 16px; font-weight: 600; }
 .smart-win-more { font-size: 13px; text-decoration: underline; }
 .smart-win-run { align-self: flex-end; font-size: 13px; padding: 6px 12px; background: #fff; color: #1a2b4c; outline: 2px solid #F2F2F2; outline-offset: 3px; }
-.build-note { padding-top: 56px; padding-bottom: 120px; text-align: center; }
+.build-note { padding-top: 56px; padding-bottom: 120px; text-align: center; display: flex; flex-direction: column; gap: 10px; }
 
 /* ---------- Stats ---------- */
 .private-sec { padding-top: 100px; padding-bottom: 120px; }

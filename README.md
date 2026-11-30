@@ -17,6 +17,7 @@ the fonts are served by the site itself.
 | **add a news** | add two files in `content/news/`: `<date>-<slug>.fr.md` and `<date>-<slug>.en.md` (see below), then commit and push |
 | **fix a text** | texts of the pages: `src/i18n/fr.json` and `src/i18n/en.json`; news: `content/news/`; legal pages: `content/legal/`. Edit, commit, push |
 | **change the release date, the beta wording or a link** | `content/site.json` |
+| **update the changelog page** (`/changelog`) | nothing to do here: the page reads `CHANGELOG.md` and `CHANGELOG.fr.md` of the app repository (branch `main`) on GitHub. Update them there |
 | **add a social network in the footer** | `content/site.json` → `"social": [{ "name": "Discord", "url": "https://…" }]` |
 | **check that everything builds** | `npm run build` (the result goes to `dist/`) |
 | **change an image** | replace it in `sources/`, then run `python scripts/prepare_images.py` (needs Pillow) |
@@ -85,7 +86,7 @@ Later, when Hurbex leaves the beta: `"beta": false` in `content/site.json`.
 
 | Folder | Content |
 |---|---|
-| `src/pages/` | one file per page: `Home`, `Download`, `Stats`, `News`, `Article`, `Legal`, `NotFound` |
+| `src/pages/` | one file per page: `Home`, `Download`, `Stats`, `News`, `Article`, `Legal`, `Changelog`, `NotFound` |
 | `src/components/` | pieces shared by the pages: header and footer (`Layout`), 3D tilt cards, cover wall, download button… |
 | `src/i18n/` | the texts (`fr.json`, `en.json`) and the `useT()` hook that gives them to the pages |
 | `src/lib/` | reading the news files (`news.ts`), looking up the GitHub release (`release.ts`) |

@@ -17,6 +17,8 @@ This website has **no cookies, no trackers, no visit statistics and no advertisi
 - **Download page**: your browser asks GitHub's public API (`api.github.com`) which version of
   Hurbex is the latest, to show the right button. The request contains nothing about you, apart
   from what any web request contains (your IP address).
+- **Changelog**: the page reads Hurbex's changelog on GitHub (`raw.githubusercontent.com`).
+  Here too, nothing about you is sent, apart from your IP address.
 - **Fonts**: they are served by the website itself. No request goes to Google or any other service.
 - **In your browser**: the website remembers the language you chose (`localStorage`) and, for the
   time of your visit, the latest version found on GitHub (`sessionStorage`). This stays in your

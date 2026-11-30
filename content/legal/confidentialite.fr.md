@@ -18,6 +18,8 @@ Ce site n'a **ni cookies, ni traceurs, ni statistiques de visite, ni publicité*
 - **Page Télécharger** : ton navigateur demande à l'API publique de GitHub (`api.github.com`) quelle
   est la dernière version d'Hurbex, pour afficher le bon bouton. La demande ne contient rien sur
   toi, à part ce que contient toute requête web (ton adresse IP).
+- **Journal des changements** : la page lit le journal des changements d'Hurbex sur GitHub
+  (`raw.githubusercontent.com`). Là aussi, rien sur toi n'est envoyé, à part ton adresse IP.
 - **Polices** : elles sont servies par le site lui-même. Aucune demande ne part vers Google ou un
   autre service.
 - **Dans ton navigateur** : le site retient la langue choisie (`localStorage`) et, le temps de ta

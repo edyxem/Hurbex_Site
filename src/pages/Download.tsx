@@ -1,4 +1,5 @@
 // Download page (mockup screen Telecharger).
+import { Link } from 'react-router-dom';
 import site from '../../content/site.json';
 import DownloadButton from '../components/DownloadButton';
 import { Rich, Tilt, TiltShot, usePageTitle } from '../components/bits';
@@ -54,6 +55,7 @@ export default function Download() {
       </section>
 
       <section className="wrap build-note">
+        <span className="muted">{t.changelog} <Link to="/changelog">{t.changelogLink}</Link></span>
         <span className="muted">{t.build} <a href={`${site.links.github}#readme`}>{t.buildLink}</a></span>
       </section>
     </>

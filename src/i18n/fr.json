@@ -6,7 +6,8 @@
     "news": "Hurbex — News",
     "legal": "Hurbex — Mentions légales",
     "privacy": "Hurbex — Confidentialité",
-    "notFound": "Hurbex — Page introuvable"
+    "notFound": "Hurbex — Page introuvable",
+    "changelog": "Hurbex — Journal des changements"
   },
   "nav": {
     "features": "Fonctionnalités",
@@ -26,6 +27,7 @@
     "stats": "Stats",
     "news": "News",
     "source": "Code source",
+    "changelog": "Journal des changements",
     "feedback": "Tes retours",
     "bug": "Signaler un bug",
     "idea": "Proposer une idée",
@@ -137,7 +139,9 @@
     "smartWinMore": "Informations complémentaires",
     "smartWinRun": "Exécuter quand même",
     "build": "Tu préfères compiler toi-même ?",
-    "buildLink": "Tout est sur GitHub →"
+    "buildLink": "Tout est sur GitHub →",
+    "changelog": "Ce qui change à chaque version :",
+    "changelogLink": "Journal des changements →"
   },
   "stats": {
     "label": "Stats",
@@ -194,6 +198,12 @@
     "tryLabel": "Essayer",
     "tryBeta": "Rejoindre la bêta →",
     "tryStable": "Télécharger Hurbex →"
+  },
+  "changelog": {
+    "title": "Journal des changements",
+    "loading": "Chargement du journal des changements…",
+    "error": "Impossible de joindre GitHub pour le moment.",
+    "errorLink": "Lire le journal sur GitHub"
   },
   "notFound": {
     "title": "Page introuvable",

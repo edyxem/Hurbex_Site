@@ -17,6 +17,7 @@ statistiques de visite ; les polices sont servies par le site lui-même.
 | **ajouter une news** | ajouter deux fichiers dans `content/news/` : `<date>-<slug>.fr.md` et `<date>-<slug>.en.md` (voir plus bas), puis commit et push |
 | **corriger un texte** | textes des pages : `src/i18n/fr.json` et `src/i18n/en.json` ; news : `content/news/` ; pages légales : `content/legal/`. Modifier, commit, push |
 | **changer la date de sortie, la mention bêta ou un lien** | `content/site.json` |
+| **mettre à jour le journal des changements** (`/changelog`) | rien à faire ici : la page lit `CHANGELOG.md` et `CHANGELOG.fr.md` du dépôt de l'app (branche `main`) sur GitHub. On les met à jour là-bas |
 | **ajouter un réseau social dans le pied de page** | `content/site.json` → `"social": [{ "name": "Discord", "url": "https://…" }]` |
 | **vérifier que tout se construit** | `npm run build` (le résultat va dans `dist/`) |
 | **changer une image** | la remplacer dans `sources/`, puis lancer `python scripts/prepare_images.py` (il faut Pillow) |
@@ -86,7 +87,7 @@ Plus tard, à la sortie de la bêta : `"beta": false` dans `content/site.json`.
 
 | Dossier | Contenu |
 |---|---|
-| `src/pages/` | un fichier par page : `Home`, `Download`, `Stats`, `News`, `Article`, `Legal`, `NotFound` |
+| `src/pages/` | un fichier par page : `Home`, `Download`, `Stats`, `News`, `Article`, `Legal`, `Changelog`, `NotFound` |
 | `src/components/` | les morceaux communs aux pages : en-tête et pied de page (`Layout`), cartes 3D, mur de jaquettes, bouton Télécharger… |
 | `src/i18n/` | les textes (`fr.json`, `en.json`) et le hook `useT()` qui les donne aux pages |
 | `src/lib/` | la lecture des news (`news.ts`), la recherche de la version sur GitHub (`release.ts`) |

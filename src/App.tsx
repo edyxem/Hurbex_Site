@@ -12,6 +12,7 @@ import Stats from './pages/Stats';
 const News = lazy(() => import('./pages/News'));
 const Article = lazy(() => import('./pages/Article'));
 const Legal = lazy(() => import('./pages/Legal'));
+const Changelog = lazy(() => import('./pages/Changelog'));
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
         <Route path="news/:slug" element={<Article />} />
         <Route path="mentions-legales" element={<Legal name="mentions-legales" />} />
         <Route path="confidentialite" element={<Legal name="confidentialite" />} />
+        <Route path="changelog" element={<Changelog />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

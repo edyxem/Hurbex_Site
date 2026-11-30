@@ -58,6 +58,7 @@ function Footer() {
             <Link className="flink" to="/telecharger">{d.footer.download}</Link>
             <Link className="flink" to="/stats">{d.footer.stats}</Link>
             <Link className="flink" to="/news">{d.footer.news}</Link>
+            <Link className="flink" to="/changelog">{d.footer.changelog}</Link>
             <a className="flink" href={site.links.github}>{d.footer.source}</a>
           </div>
           <div className="foot-col wide">
