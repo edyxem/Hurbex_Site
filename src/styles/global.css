@@ -21,7 +21,7 @@ main { flex: 1 0 auto; }
 .ttl { font-family: Anybody, sans-serif; font-stretch: 125%; font-weight: 800; letter-spacing: -0.01em; margin: 0; }
 .lbl { font-family: Oxanium, monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: #A3A3A3; }
 .lbl.white { color: #F2F2F2; }
-.h-hero { font-size: clamp(44px, 7.4vw, 96px); line-height: 1; max-width: 1050px; }
+.h-hero { font-size: clamp(40px, 5.2vw, 76px); line-height: 1.02; max-width: 1136px; } /* sized so each sentence of the title holds on one line on a large screen */
 .h-l { font-size: clamp(36px, 4.6vw, 58px); line-height: 1.04; }
 .h-m { font-size: clamp(34px, 4.4vw, 54px); line-height: 1.06; }
 .h-m2 { font-size: clamp(32px, 4vw, 50px); line-height: 1.06; }
