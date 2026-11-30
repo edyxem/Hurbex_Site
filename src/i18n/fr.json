@@ -1,6 +1,6 @@
 {
   "meta": {
-    "home": "Hurbex — Tous tes jeux. Un seul endroit.",
+    "home": "Hurbex — Arrête de chercher. Joue.",
     "download": "Hurbex — Télécharger",
     "stats": "Hurbex — Stats",
     "news": "Hurbex — News",
@@ -37,7 +37,7 @@
   },
   "home": {
     "badge": "Sortie le {dateYear}",
-    "title": "Tous tes jeux.\nUn seul endroit.",
+    "title": "Arrête de chercher.\nJoue.",
     "text": "Steam, Epic, GOG, Battle.net… Hurbex réunit tous tes jeux dans une seule bibliothèque. Un clic, et tu joues.",
     "download": "Télécharger gratuitement",
     "github": "Voir sur GitHub",
