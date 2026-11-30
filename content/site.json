@@ -10,5 +10,14 @@
     "issues": "https://github.com/edyxem/Hurbex_Launcher/issues/new",
     "releasesApi": "https://api.github.com/repos/edyxem/Hurbex_Launcher/releases?per_page=10"
   },
-  "social": []
+  "social": [
+    {
+      "name": "X",
+      "url": "https://x.com/edem12x"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/edyxem"
+    }
+  ]
 }
