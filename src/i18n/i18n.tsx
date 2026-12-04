@@ -11,10 +11,18 @@ const en: Dict = enJson;
 const DICTS: Record<Lang, Dict> = { fr, en };
 const KEY = 'hurbex.lang'; // remembered in the browser only (localStorage), never sent anywhere
 
+// A choice made with the FR / EN buttons wins. Otherwise the site follows the browser:
+// the first of its languages that is French or English (a Spanish browser that also lists
+// French gets French); any other browser gets English.
 function firstLang(): Lang {
   const saved = localStorage.getItem(KEY);
   if (saved === 'fr' || saved === 'en') return saved;
-  return navigator.language.toLowerCase().startsWith('fr') ? 'fr' : 'en';
+  const langs = navigator.languages?.length ? navigator.languages : [navigator.language];
+  for (const l of langs) {
+    const code = l.toLowerCase().slice(0, 2);
+    if (code === 'fr' || code === 'en') return code;
+  }
+  return 'en';
 }
 
 type Ctx = { lang: Lang; d: Dict; setLang: (l: Lang) => void };

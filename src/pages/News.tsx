@@ -43,7 +43,7 @@ export default function News() {
           <Link to={`/news/${featured.slug}`} className="tilt" {...tilt.handlers}>
             <div ref={tilt.face} className="face card featured">
               {featured.image && (
-                <div className="pop featured-img">
+                <div className="featured-img">
                   <Shot name={featured.image as ShotName} alt={featured.title} />
                 </div>
               )}

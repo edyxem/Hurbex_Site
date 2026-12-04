@@ -13,7 +13,7 @@ statistiques de visite ; les polices sont servies par le site lui-même.
 
 | Je veux… | Ce que je fais |
 |---|---|
-| **voir le site sur mon PC** | `npm install` (une fois), puis `npm run dev` et ouvrir <http://localhost:5173/Hurbex_Site/> |
+| **voir le site sur mon PC** | `npm install` (une fois), puis `npm run dev` et ouvrir <http://localhost:5173/> |
 | **ajouter une news** | ajouter deux fichiers dans `content/news/` : `<date>-<slug>.fr.md` et `<date>-<slug>.en.md` (voir plus bas), puis commit et push |
 | **corriger un texte** | textes des pages : `src/i18n/fr.json` et `src/i18n/en.json` ; news : `content/news/` ; pages légales : `content/legal/`. Modifier, commit, push |
 | **changer la date de sortie, la mention bêta ou un lien** | `content/site.json` |
@@ -62,24 +62,19 @@ prend la plus récente qui n'est pas un brouillon et qui contient un fichier `Hu
 
 La réponse est gardée 10 minutes dans le `sessionStorage` du navigateur.
 
-## Le jour de la sortie (5 décembre 2026)
+## La mise en ligne
 
-Une fois, avant le jour J (déjà possible maintenant) :
+Le site est à l'adresse <https://hurbex.games/> (GitHub Pages, domaine réglé dans **Settings** →
+**Pages**). Chaque push sur `main` le republie (**Actions** → **Deploy website**) ; on peut aussi
+le lancer à la main depuis cet écran avec **Run workflow**.
 
-1. Sur GitHub, ouvrir le dépôt `Hurbex_Site` → **Settings** → **Pages** → **Build and
-   deployment** → **Source : GitHub Actions**.
-2. Vérifier que le dépôt est **public** (GitHub Pages est gratuit pour les dépôts publics).
+Le jour de sortie d'une nouvelle version de l'app :
 
-Le 5 décembre :
-
-1. Dans le dépôt de l'app, pousser le tag `v1.0.0` : le workflow de release de l'app publie l'installateur.
+1. Dans le dépôt de l'app, pousser le tag (par exemple `v1.0.0`) : le workflow de release de l'app publie l'installateur.
 2. Vérifier que la version apparaît sur <https://github.com/edyxem/Hurbex_Launcher/releases> avec
-   `Hurbex-1.0.0-setup.exe`.
-3. Dans ce dépôt : **Actions** → **Deploy website** → **Run workflow** (branche `main`).
-4. Ouvrir <https://edyxem.github.io/Hurbex_Site/> → page Télécharger : le bouton dit
-   « Télécharger la bêta » et affiche la bonne version et la bonne taille.
-5. À partir de là, pour publier chaque push automatiquement : dans `.github/workflows/deploy.yml`,
-   enlever le `#` devant `push:` et `branches: [main]`, commit et push.
+   `Hurbex-<version>-setup.exe`.
+3. Ouvrir <https://hurbex.games/telecharger> : le bouton affiche tout seul la nouvelle version et sa
+   taille (jusqu'à 10 minutes d'attente, le navigateur garde la réponse ce temps-là).
 
 Plus tard, à la sortie de la bêta : `"beta": false` dans `content/site.json`.
 

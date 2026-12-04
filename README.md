@@ -13,7 +13,7 @@ the fonts are served by the site itself.
 
 | I want to… | What to do |
 |---|---|
-| **see the site on my PC** | `npm install` (once), then `npm run dev` and open <http://localhost:5173/Hurbex_Site/> |
+| **see the site on my PC** | `npm install` (once), then `npm run dev` and open <http://localhost:5173/> |
 | **add a news** | add two files in `content/news/`: `<date>-<slug>.fr.md` and `<date>-<slug>.en.md` (see below), then commit and push |
 | **fix a text** | texts of the pages: `src/i18n/fr.json` and `src/i18n/en.json`; news: `content/news/`; legal pages: `content/legal/`. Edit, commit, push |
 | **change the release date, the beta wording or a link** | `content/site.json` |
@@ -61,24 +61,19 @@ the newest one that is not a draft and has a `Hurbex-<version>-setup.exe` file.
 
 The answer is kept 10 minutes in the browser's `sessionStorage`.
 
-## Launch day (5 December 2026)
+## Publishing
 
-Once, before launch day (already possible now):
+The site lives at <https://hurbex.games/> (GitHub Pages, custom domain set in **Settings** →
+**Pages**). Every push to `main` publishes it again (**Actions** → **Deploy website**); it can also
+be started by hand there with **Run workflow**.
 
-1. On GitHub, open the `Hurbex_Site` repository → **Settings** → **Pages** → **Build and
-   deployment** → **Source: GitHub Actions**.
-2. Check that the repository is **public** (GitHub Pages is free for public repositories).
+On release day of a new version of the app:
 
-On 5 December:
-
-1. In the app repository, push the tag `v1.0.0`: the app's release workflow publishes the installer.
+1. In the app repository, push the tag (for example `v1.0.0`): the app's release workflow publishes the installer.
 2. Check that the release appears on <https://github.com/edyxem/Hurbex_Launcher/releases> with
-   `Hurbex-1.0.0-setup.exe`.
-3. In this repository: **Actions** → **Deploy website** → **Run workflow** (branch `main`).
-4. Open <https://edyxem.github.io/Hurbex_Site/> → Download page: the button says
-   "Download the beta" and gives the right version and size.
-5. From then on, to publish each push automatically: in `.github/workflows/deploy.yml`, remove the
-   `#` in front of `push:` and `branches: [main]`, commit and push.
+   `Hurbex-<version>-setup.exe`.
+3. Open <https://hurbex.games/telecharger>: the button gives the new version and size by itself
+   (allow up to 10 minutes, the browser keeps the answer that long).
 
 Later, when Hurbex leaves the beta: `"beta": false` in `content/site.json`.
 

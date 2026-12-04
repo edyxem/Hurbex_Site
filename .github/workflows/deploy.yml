@@ -1,14 +1,11 @@
-# Builds the website and publishes it on GitHub Pages (https://edyxem.github.io/Hurbex_Site/).
-#
-# Until launch day (5 December 2026) it only runs when started by hand:
-#   GitHub > Actions > "Deploy website" > Run workflow.
-# On launch day, remove the two "#" below "push:" so that every push to main publishes the site.
+# Builds the website and publishes it on GitHub Pages (https://hurbex.games/).
+# Runs on every push to main, and by hand: GitHub > Actions > "Deploy website" > Run workflow.
 name: Deploy website
 
 on:
   workflow_dispatch:
-   push:
-     branches: [main]
+  push:
+    branches: [main]
 
 permissions:
   contents: read

@@ -9,7 +9,7 @@ import './styles/global.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    {/* basename: the site lives under /Hurbex_Site/ on GitHub Pages */}
+    {/* basename: the site's base path, "/" on hurbex.games */}
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <LangProvider>
         <App />

@@ -3,7 +3,7 @@ import { Fragment, useEffect, type ReactNode } from 'react';
 import { useT } from '../i18n/i18n';
 import { useTilt } from './useTilt';
 
-const BASE = import.meta.env.BASE_URL; // "/Hurbex_Site/"
+const BASE = import.meta.env.BASE_URL; // "/" (the site is at the root of hurbex.games)
 
 /** Address of a file of public/, e.g. asset("brand/hurbex-logo.png"). */
 export const asset = (path: string) => BASE + path;
