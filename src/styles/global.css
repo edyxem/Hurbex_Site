@@ -259,11 +259,28 @@ a.tag:hover { color: #FFFFFF; background: #262626; }
 .prose code { font-family: Oxanium, monospace; font-size: .9em; background: #161616; border: 1px solid #262626; border-radius: 6px; padding: 1px 6px; }
 .prose em { color: #A3A3A3; }
 .legal { padding-top: 72px; padding-bottom: 120px; }
+/* Legal pages: the menu on the left, the text on the right (one column on a phone) */
+.legal-layout { display: grid; grid-template-columns: 220px minmax(0, 760px); gap: 64px; justify-content: center; align-items: start; }
+.legal-nav { position: sticky; top: 104px; display: flex; flex-direction: column; gap: 4px; }
+.legal-nav .lbl { margin-bottom: 10px; }
+.legal-link { color: #A3A3A3; text-decoration: none; font-size: 16px; padding: 7px 0; }
+.legal-link:hover, .legal-link.on { color: #F2F2F2; }
+.legal-link.on { font-weight: 600; }
+
+/* Minimum configuration: one line on the home page, a full block on the Download page */
+.min-config { padding: 22px 28px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }
+.config { padding: 28px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px 32px; }
+.config-item { display: flex; flex-direction: column; gap: 8px; }
 .notfound { padding-bottom: 160px; }
 .page-loading { min-height: 70vh; }
 
 /* ---------- Tablets and phones ---------- */
 @media (max-width: 900px) {
+  .legal-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .legal-nav { position: static; flex-direction: row; flex-wrap: wrap; gap: 8px; }
+  .legal-nav .lbl { width: 100%; margin-bottom: 0; }
+  .legal-link { padding: 8px 14px; border: 1px solid #262626; border-radius: 999px; font-size: 14px; }
+  .legal-link.on { border-color: #F2F2F2; }
   /* Header on two lines: logo + Download on top, then the links (they scroll sideways if needed) and FR|EN. */
   .top-in { gap: 6px 16px; padding-top: 12px; padding-bottom: 8px; }
   .brand { order: 1; }

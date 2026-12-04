@@ -68,6 +68,12 @@ function Footer() {
             <span className="small-note">{d.footer.feedbackNote}</span>
           </div>
           <div className="foot-col">
+            <span className="lbl">{d.footer.legalTitle}</span>
+            <Link className="flink" to="/mentions-legales">{d.footer.legal}</Link>
+            <Link className="flink" to="/conditions-utilisation">{d.footer.terms}</Link>
+            <Link className="flink" to="/confidentialite">{d.footer.privacy}</Link>
+          </div>
+          <div className="foot-col">
             <span className="lbl">{d.footer.follow}</span>
             <div className="tags">
               <a href={site.links.github} className="tag">GitHub</a>
@@ -81,8 +87,6 @@ function Footer() {
         <div className="foot-bottom">
           <span>{d.footer.copyright}</span>
           <span className="foot-links">
-            <Link to="/mentions-legales">{d.footer.legal}</Link>
-            <Link to="/confidentialite">{d.footer.privacy}</Link>
             <span>
               <button type="button" className="textbtn" onClick={() => setLang('fr')}>Français</button> ·{' '}
               <button type="button" className="textbtn" onClick={() => setLang('en')}>English</button>

@@ -40,6 +40,20 @@ export default function Download() {
         </div>
       </section>
 
+      {/* Minimum configuration (the home page links here with #configuration) */}
+      <section id="configuration" className="wrap pt80 col g28">
+        <h2 className="ttl h-s">{t.configTitle}</h2>
+        <div className="card config">
+          {t.config.map((c) => (
+            <div key={c.k} className="config-item">
+              <span className="lbl">{c.k}</span>
+              <span className="strong17">{c.v}</span>
+            </div>
+          ))}
+        </div>
+        <p className="muted lh16 m0">{t.configNote}</p>
+      </section>
+
       <section className="wrap pt80">
         <div className="card smart">
           <div className="col g10 grow1 basis420">

@@ -38,6 +38,8 @@ export default function Home() {
   const h = d.home;
   usePageTitle(d.meta.home);
   const dateYear = formatDate(site.releaseDate, lang, { day: 'numeric', month: 'long', year: 'numeric' });
+  // Before the release date: "Out on 5 December 2026". From that day on: "Version 1.0 out now".
+  const released = Date.now() >= Date.parse(site.releaseDate + 'T00:00:00Z');
 
   return (
     <>
@@ -47,7 +49,7 @@ export default function Home() {
         <section className="wrap above hero">
           <span className="badge">
             <span className="dot" />
-            <span className="lbl white">{fill(h.badge, { dateYear })}</span>
+            <span className="lbl white">{released ? fill(h.badgeOut, { version: site.version }) : fill(h.badge, { dateYear })}</span>
           </span>
           <h1 className="ttl h-hero"><Rich text={h.title} /></h1>
           <p className="lead hero-text">{h.text}</p>
@@ -63,6 +65,20 @@ export default function Home() {
           </div>
         </section>
       </div>
+
+      {/* Stores: right under the top, so a visitor sees at once that their games are covered */}
+      <section className="stores">
+        <span className="lbl">{h.stores.label}</span>
+        <div className="marquee-box">
+          <div className="marquee">
+            {[0, 1].map((copy) =>
+              [...STORES, h.stores.folders].map((s) => (
+                <span key={`${copy}-${s}`} className="tag big" aria-hidden={copy === 1 || undefined}>{s}</span>
+              )),
+            )}
+          </div>
+        </div>
+      </section>
 
       {/* The idea */}
       <section className="wrap sec split">
@@ -80,18 +96,6 @@ export default function Home() {
         </div>
         <div className="grow14 basis520">
           <TiltShot name="session" alt={h.principle.shotAlt} />
-        </div>
-      </section>
-      <section className="stores">
-        <span className="lbl">{h.stores.label}</span>
-        <div className="marquee-box">
-          <div className="marquee">
-            {[0, 1].map((copy) =>
-              [...STORES, h.stores.folders].map((s) => (
-                <span key={`${copy}-${s}`} className="tag big" aria-hidden={copy === 1 || undefined}>{s}</span>
-              )),
-            )}
-          </div>
         </div>
       </section>
 
@@ -114,10 +118,35 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Light: runs on a modest PC. The full minimum configuration is on the Download page. */}
+      <section id="leger" className="wrap sec col g36">
+        <div className="col g14">
+          <span className="lbl">{h.light.label}</span>
+          <h2 className="ttl h-m"><Rich text={h.light.title} /></h2>
+          <p className="body max560 m0">{h.light.text}</p>
+        </div>
+        <div className="grid g20 min240">
+          {h.light.items.map((s) => (
+            <Tilt key={s.t} faceClass="card p32 col g8">
+              <span className="pop num56">{s.n} <span className="num-unit">{s.u}</span></span>
+              <span className="pop muted f16">{s.t}</span>
+            </Tilt>
+          ))}
+        </div>
+        <div className="card min-config">
+          <span className="col g6">
+            <span className="lbl">{h.light.minTitle}</span>
+            <span className="f16">{h.light.min}</span>
+          </span>
+          <Link to={{ pathname: '/telecharger', hash: '#configuration' }} className="muted-link">{h.light.more}</Link>
+        </div>
+      </section>
+
       {/* Friends */}
       <section id="amis" className="wrap sec">
         <div className="card friends-box">
           <div className="col g22 grow1 basis380">
+            <span className="tag tagw self-start">{h.friends.soon}</span>
             <h2 className="ttl h-l"><Rich text={h.friends.title} /></h2>
             <p className="body max460">{h.friends.text}</p>
             <div className="points">
@@ -125,7 +154,6 @@ export default function Home() {
                 <div key={p} className="point"><Icon>{FRIEND_ICONS[i]}</Icon><span>{p}</span></div>
               ))}
             </div>
-            <span className="muted f14">{h.friends.note}</span>
           </div>
           <div className="friends-demo">
             <Tilt faceClass="r24">
@@ -150,22 +178,6 @@ export default function Home() {
               </div>
             </Tilt>
           </div>
-        </div>
-      </section>
-
-      {/* Light */}
-      <section className="wrap sec col g36">
-        <div className="col g14">
-          <span className="lbl">{h.light.label}</span>
-          <h2 className="ttl h-m"><Rich text={h.light.title} /></h2>
-        </div>
-        <div className="grid g20 min240">
-          {h.light.items.map((s) => (
-            <Tilt key={s.t} faceClass="card p32 col g8">
-              <span className="pop num56">{s.n} <span className="num-unit">{s.u}</span></span>
-              <span className="pop muted f16">{s.t}</span>
-            </Tilt>
-          ))}
         </div>
       </section>
 

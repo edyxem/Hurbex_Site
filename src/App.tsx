@@ -24,6 +24,7 @@ export default function App() {
         <Route path="news" element={<News />} />
         <Route path="news/:slug" element={<Article />} />
         <Route path="mentions-legales" element={<Legal name="mentions-legales" />} />
+        <Route path="conditions-utilisation" element={<Legal name="conditions-utilisation" />} />
         <Route path="confidentialite" element={<Legal name="confidentialite" />} />
         <Route path="changelog" element={<Changelog />} />
         <Route path="*" element={<NotFound />} />

@@ -7,6 +7,7 @@
     "legal": "Hurbex — Mentions légales",
     "privacy": "Hurbex — Confidentialité",
     "notFound": "Hurbex — Page introuvable",
+    "terms": "Hurbex — Conditions d'utilisation",
     "changelog": "Hurbex — Changelog"
   },
   "nav": {
@@ -35,12 +36,15 @@
     "follow": "Suivre le projet",
     "legal": "Mentions légales",
     "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation",
+    "legalTitle": "Légal",
     "copyright": "© 2026 Hurbex · Licence MIT"
   },
   "home": {
     "badge": "Sortie le {dateYear}",
+    "badgeOut": "Version {version} disponible",
     "title": "Arrête de chercher.\nCommence à jouer.",
-    "text": "Steam, Epic, GOG, Battle.net… Hurbex réunit tous tes jeux dans une seule bibliothèque. Un clic, et tu joues.",
+    "text": "Hurbex trouve les jeux déjà installés sur ton PC, quelle que soit la boutique, et les range au même endroit. Tu choisis, tu cliques, tu joues.",
     "download": "Télécharger gratuitement",
     "github": "Voir sur GitHub",
     "note": "Windows 10 et 11 · Gratuit · Open source",
@@ -49,8 +53,8 @@
       "label": "Le principe",
       "title": "Un clic.\nLe jeu démarre.",
       "text": "Fini de passer d'un launcher à l'autre. Choisis ton jeu dans Hurbex : il se lance directement, peu importe la boutique, sans ouvrir son launcher.",
-      "folderTitle": "Tes jeux dans un simple dossier ?",
-      "folderText": "Jeux indé, itch.io, installateurs GOG… Hurbex les regroupe avec tous les autres et les lance pour toi. Il devient leur launcher.",
+      "folderTitle": "Et les jeux qui ne viennent d'aucune boutique ?",
+      "folderText": "Un jeu itch.io, un installateur GOG, un petit jeu indé rangé dans un dossier : montre ce dossier à Hurbex, il les ajoute à ta bibliothèque avec les autres.",
       "shotAlt": "Hurbex pendant une partie"
     },
     "stores": {
@@ -62,7 +66,7 @@
       "title": "Pensé pour le plaisir de jouer.",
       "items": [
         { "alt": "Fiche d'un jeu", "title": "Une bibliothèque qui claque", "text": "Jaquettes, descriptions et genres ajoutés tout seuls. Ta collection n'a jamais été aussi belle." },
-        { "alt": "Recherche rapide", "title": "Trouve tout, tout de suite", "text": "Trois lettres et ton jeu est là. Au clavier comme à la manette." },
+        { "alt": "Recherche rapide", "title": "Trouve tout, tout de suite", "text": "Trois lettres au clavier et ton jeu est là. La manette arrive avec la v1.1." },
         { "alt": "Statistiques de jeu", "title": "Ton année de jeu", "text": "Heures jouées, séries, jeux favoris : tes stats, toujours à jour." },
         { "alt": "Profil du joueur", "title": "Monte de niveau", "text": "Gagne de l'XP en jouant, débloque des badges et montre ta carte de joueur." }
       ]
@@ -71,7 +75,7 @@
       "title": "Joue avec\ntes potes.",
       "text": "Connecte-toi en un clic avec Discord, ou avec ton e-mail. Retrouve tes amis dans Hurbex, vois à quoi ils jouent et rejoins-les en un clic.",
       "points": ["Discord ou e-mail", "Qui joue, en direct", "Rejoins en un clic", "Discute et invite"],
-      "note": "Le compte sert seulement aux amis : tout le reste marche sans compte.",
+      "soon": "Arrive en v1.1",
       "live": "En jeu maintenant",
       "invites": "T'invite",
       "join": "Rejoindre",
@@ -81,13 +85,17 @@
     },
     "light": {
       "label": "Léger, gratuit, open source",
-      "title": "Il se fait oublier\nquand tu joues.",
+      "title": "Pas besoin\nd'un PC de gamer.",
+      "text": "Hurbex a été testé sur une puce graphique Intel UHD 600, celle des petits PC portables d'entrée de gamme. Le carrousel y tourne à 60 images par seconde.",
       "items": [
         { "n": "5", "u": "Mo", "t": "à télécharger" },
-        { "n": "96", "u": "Mo", "t": "de mémoire, c'est tout" },
-        { "n": "0", "u": "%", "t": "de processeur au repos" },
-        { "n": "0", "u": "€", "t": "gratuit, pour de vrai" }
-      ]
+        { "n": "96", "u": "Mo", "t": "de mémoire, fenêtre ouverte" },
+        { "n": "0", "u": "%", "t": "de processeur quand rien ne bouge" },
+        { "n": "60", "u": "i/s", "t": "sur une puce graphique d'entrée de gamme" }
+      ],
+      "minTitle": "Configuration minimale",
+      "min": "Windows 10 ou 11 (64 bits) · processeur 2 cœurs · 4 Go de RAM · carte graphique DirectX 11",
+      "more": "Tous les détails →"
     },
     "news": {
       "label": "News",
@@ -132,6 +140,14 @@
       { "t": "Installe", "d": "Double-clic, et c'est installé. Pas besoin d'être administrateur." },
       { "t": "Joue", "d": "Hurbex trouve tes jeux tout seul. Choisis-en un, clique sur Jouer." }
     ],
+    "configTitle": "Configuration minimale",
+    "config": [
+      { "k": "Système", "v": "Windows 10 ou 11, 64 bits" },
+      { "k": "Processeur", "v": "2 cœurs" },
+      { "k": "Mémoire", "v": "4 Go de RAM" },
+      { "k": "Carte graphique", "v": "Compatible DirectX 11" }
+    ],
+    "configNote": "Presque tous les PC de moins de dix ans. Testé sur une puce Intel UHD 600, celle des petits portables d'entrée de gamme.",
     "smartTitle": "Windows affiche « Windows a protégé votre ordinateur » ?",
     "smartText": "C'est normal pour un nouveau logiciel indépendant. Clique sur **Informations complémentaires**, puis **Exécuter quand même**. Le code est public sur GitHub.",
     "smartAria": "Illustration de la fenêtre Windows SmartScreen",

@@ -13,7 +13,7 @@ featured: true
 - **All your games in one place**: Steam, Epic, GOG, Ubisoft, EA, Battle.net, Xbox and more.
 - **One click to play**, without opening the store's launcher.
 - **Your stats and your profile**: playtime, streaks, level and badges.
-- **Instant search**, with a keyboard or a controller.
+- **Instant search**, with the keyboard (controller support comes with v1.1).
 - **In English and French.**
 
 ## What's a beta?

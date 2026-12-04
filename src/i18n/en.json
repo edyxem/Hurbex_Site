@@ -7,6 +7,7 @@
     "legal": "Hurbex — Legal notice",
     "privacy": "Hurbex — Privacy",
     "notFound": "Hurbex — Page not found",
+    "terms": "Hurbex — Terms of use",
     "changelog": "Hurbex — Changelog"
   },
   "nav": {
@@ -35,12 +36,15 @@
     "follow": "Follow the project",
     "legal": "Legal notice",
     "privacy": "Privacy",
+    "terms": "Terms of use",
+    "legalTitle": "Legal",
     "copyright": "© 2026 Hurbex · MIT licence"
   },
   "home": {
     "badge": "Out on {dateYear}",
+    "badgeOut": "Version {version} out now",
     "title": "Stop searching.\nStart playing.",
-    "text": "Steam, Epic, GOG, Battle.net… Hurbex brings all your games together in a single library. One click, and you're playing.",
+    "text": "Hurbex finds the games already installed on your PC, whatever the store, and puts them in one place. Pick one, click, play.",
     "download": "Download for free",
     "github": "View on GitHub",
     "note": "Windows 10 and 11 · Free · Open source",
@@ -49,8 +53,8 @@
       "label": "The idea",
       "title": "One click.\nThe game starts.",
       "text": "No more jumping from one launcher to another. Pick your game in Hurbex: it starts right away, whatever the store, without opening its launcher.",
-      "folderTitle": "Games sitting in a plain folder?",
-      "folderText": "Indie games, itch.io, GOG installers… Hurbex puts them with all the others and launches them for you. It becomes their launcher.",
+      "folderTitle": "And games that don't come from any store?",
+      "folderText": "An itch.io game, a GOG installer, a small indie game sitting in a folder: show that folder to Hurbex and it adds it to your library with the rest.",
       "shotAlt": "Hurbex during a game"
     },
     "stores": {
@@ -62,7 +66,7 @@
       "title": "Made for the joy of playing.",
       "items": [
         { "alt": "A game's page", "title": "A library that looks great", "text": "Covers, descriptions and genres added on their own. Your collection has never looked this good." },
-        { "alt": "Quick search", "title": "Find anything, right away", "text": "Three letters and your game is there. With a keyboard or a controller." },
+        { "alt": "Quick search", "title": "Find anything, right away", "text": "Type three letters and your game is there. Controller support comes with v1.1." },
         { "alt": "Gaming stats", "title": "Your year of gaming", "text": "Hours played, streaks, favourite games: your stats, always up to date." },
         { "alt": "Player profile", "title": "Level up", "text": "Earn XP by playing, unlock badges and show off your player card." }
       ]
@@ -71,7 +75,7 @@
       "title": "Play with\nyour friends.",
       "text": "Sign in with one click with Discord, or with your e-mail. Find your friends in Hurbex, see what they're playing and join them in one click.",
       "points": ["Discord or e-mail", "Who's playing, live", "Join in one click", "Chat and invite"],
-      "note": "The account is only for friends: everything else works without an account.",
+      "soon": "Coming in v1.1",
       "live": "Playing now",
       "invites": "Invites you",
       "join": "Join",
@@ -81,13 +85,17 @@
     },
     "light": {
       "label": "Light, free, open source",
-      "title": "It stays out of the way\nwhile you play.",
+      "title": "No gaming PC\nneeded.",
+      "text": "Hurbex is tested on an Intel UHD 600 graphics chip, the kind found in entry-level laptops. The carousel runs at 60 frames per second on it.",
       "items": [
         { "n": "5", "u": "MB", "t": "to download" },
-        { "n": "96", "u": "MB", "t": "of memory, that's all" },
-        { "n": "0", "u": "%", "t": "CPU when idle" },
-        { "n": "0", "u": "€", "t": "free, for real" }
-      ]
+        { "n": "96", "u": "MB", "t": "of memory, window open" },
+        { "n": "0", "u": "%", "t": "CPU when nothing moves" },
+        { "n": "60", "u": "fps", "t": "on an entry-level graphics chip" }
+      ],
+      "minTitle": "Minimum requirements",
+      "min": "Windows 10 or 11 (64-bit) · 2-core processor · 4 GB of RAM · DirectX 11 graphics",
+      "more": "All the details →"
     },
     "news": {
       "label": "News",
@@ -132,6 +140,14 @@
       { "t": "Install", "d": "Double-click, and it's installed. No need to be an administrator." },
       { "t": "Play", "d": "Hurbex finds your games on its own. Pick one, click Play." }
     ],
+    "configTitle": "Minimum requirements",
+    "config": [
+      { "k": "System", "v": "Windows 10 or 11, 64-bit" },
+      { "k": "Processor", "v": "2 cores" },
+      { "k": "Memory", "v": "4 GB of RAM" },
+      { "k": "Graphics", "v": "DirectX 11 compatible" }
+    ],
+    "configNote": "Almost any PC from the last ten years. Tested on an Intel UHD 600, the graphics chip of entry-level laptops.",
     "smartTitle": "Windows says “Windows protected your PC”?",
     "smartText": "That's normal for new independent software. Click **More info**, then **Run anyway**. The code is public on GitHub.",
     "smartAria": "Illustration of the Windows SmartScreen window",

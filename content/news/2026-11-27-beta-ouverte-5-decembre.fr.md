@@ -13,7 +13,7 @@ featured: true
 - **Tous tes jeux au même endroit** : Steam, Epic, GOG, Ubisoft, EA, Battle.net, Xbox et plus.
 - **Un clic pour jouer**, sans ouvrir le launcher de la boutique.
 - **Tes stats et ton profil** : temps de jeu, séries, niveau et badges.
-- **Une recherche instantanée**, au clavier ou à la manette.
+- **Une recherche instantanée**, au clavier (la manette arrive avec la v1.1).
 - **En français et en anglais.**
 
 ## Une bêta, c'est quoi ?
