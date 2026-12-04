@@ -39,7 +39,7 @@ export function Tilt({ className = '', faceClass = '', hero = false, children }:
   );
 }
 
-export type ShotName = 'home' | 'game' | 'stats' | 'session' | 'profile' | 'palette' | 'settings' | 'settings-appearance' | 'platforms' | 'recap';
+export type ShotName = 'home' | 'game' | 'stats' | 'session' | 'profile' | 'palette' | 'settings' | 'recap' | 'visuals';
 
 /** A real screenshot of the app, in the visitor's language, light (WebP) and loaded only when needed. */
 export function Shot({ name, alt, eager = false, className = 'shot' }: { name: ShotName; alt: string; eager?: boolean; className?: string }) {
