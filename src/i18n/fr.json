@@ -124,7 +124,6 @@
     "follow": "Suivre le projet sur GitHub",
     "hintBefore": "Le bouton de téléchargement apparaîtra ici le jour de la sortie.",
     "hintAfter": "Version {version} · {size} · Windows 10 et 11 (64 bits)",
-    "buttonBeta": "Télécharger la bêta",
     "button": "Télécharger",
     "loading": "Recherche de la dernière version…",
     "error": "Impossible de joindre GitHub pour le moment.",

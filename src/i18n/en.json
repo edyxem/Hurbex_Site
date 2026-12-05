@@ -124,7 +124,6 @@
     "follow": "Follow the project on GitHub",
     "hintBefore": "The download button will show up here on release day.",
     "hintAfter": "Version {version} · {size} · Windows 10 and 11 (64-bit)",
-    "buttonBeta": "Download the beta",
     "button": "Download",
     "loading": "Looking for the latest version…",
     "error": "GitHub can't be reached right now.",

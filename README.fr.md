@@ -54,8 +54,8 @@ La page Télécharger demande à l'API publique de GitHub les versions de `edyxe
 prend la plus récente qui n'est pas un brouillon et qui contient un fichier `Hurbex-<version>-setup.exe`.
 
 - Pas encore de version → « Disponible le 5 décembre » (grisé) et « Suivre le projet sur GitHub ».
-- Version trouvée → « Télécharger la bêta » (ou « Télécharger » quand `"beta": false` dans
-  `content/site.json`), avec sa version et sa taille. La mention bêta vient de `content/site.json`,
+- Version trouvée → « Télécharger », avec sa version et sa taille. L'étiquette « Bêta 1.0 »
+  à côté, et le texte au-dessus, restent tant que `"beta": true` dans `content/site.json`. La mention bêta vient de `content/site.json`,
   car le workflow de release de l'app publie la v1.0.0 comme une version normale ; la case
   « pre-release » de GitHub compte aussi.
 - GitHub injoignable → un lien vers la page des versions.

@@ -1,6 +1,6 @@
 // The download block of the Download page: text, button, hint and tags.
 // - no release on GitHub yet: "Available on 5 December" (disabled) + "Follow the project on GitHub";
-// - release found: "Download the beta" (or "Download" when content/site.json says "beta": false),
+// - release found: "Download" (the version tag next to it still says "Beta 1.0" while content/site.json says "beta": true),
 //   linking the Hurbex-<version>-setup.exe file, with its version and size;
 // - GitHub unreachable: a link to the releases page.
 import site from '../../content/site.json';
@@ -34,7 +34,7 @@ export default function DownloadButton() {
         {release && (
           <a className="pill" href={release.url}>
             <PlayIcon size={14} />
-            {beta ? t.buttonBeta : t.button}
+            {t.button}
           </a>
         )}
         {state.status === 'error' && <a className="pill" href={site.links.releases}>{t.errorLink}</a>}

@@ -54,8 +54,8 @@ The download page asks GitHub's public API for the releases of `edyxem/Hurbex_La
 the newest one that is not a draft and has a `Hurbex-<version>-setup.exe` file.
 
 - No release yet → "Available on 5 December" (disabled) and "Follow the project on GitHub".
-- Release found → "Download the beta" (or "Download" when `"beta": false` in `content/site.json`),
-  with its version and size. The beta wording comes from `content/site.json`, because the app's
+- Release found → "Download", with its version and size. The "Beta 1.0" tag next to it, and
+  the text above, stay while `"beta": true` in `content/site.json`. The beta wording comes from `content/site.json`, because the app's
   release workflow publishes v1.0.0 as a normal release; GitHub's "pre-release" box also counts.
 - GitHub unreachable → a link to the releases page.
 
