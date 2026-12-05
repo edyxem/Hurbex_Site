@@ -88,7 +88,7 @@
       "title": "No gaming PC\nneeded.",
       "text": "Hurbex is tested on an Intel UHD 600 graphics chip, the kind found in entry-level laptops. The carousel runs at 60 frames per second on it.",
       "items": [
-        { "n": "5", "u": "MB", "t": "to download" },
+        { "n": "10", "u": "MB", "t": "to download" },
         { "n": "96", "u": "MB", "t": "of memory, window open" },
         { "n": "0", "u": "%", "t": "CPU when nothing moves" },
         { "n": "60", "u": "fps", "t": "on an entry-level graphics chip" }

@@ -88,7 +88,7 @@
       "title": "Pas besoin\nd'un PC de gamer.",
       "text": "Hurbex a été testé sur une puce graphique Intel UHD 600, celle des petits PC portables d'entrée de gamme. Le carrousel y tourne à 60 images par seconde.",
       "items": [
-        { "n": "5", "u": "Mo", "t": "à télécharger" },
+        { "n": "10", "u": "Mo", "t": "à télécharger" },
         { "n": "96", "u": "Mo", "t": "de mémoire, fenêtre ouverte" },
         { "n": "0", "u": "%", "t": "de processeur quand rien ne bouge" },
         { "n": "60", "u": "i/s", "t": "sur une puce graphique d'entrée de gamme" }
